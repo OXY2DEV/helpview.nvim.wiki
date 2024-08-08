@@ -48,7 +48,11 @@ heading_1 = {
   - decorated
   - border
 
-## 🎨 Style: simple
+## ✨ Styles
+
+Helpview comes with a few styles that can change how headings look.
+
+### 🎨 Style: simple
 
 ```lua
 heading_1 = {
@@ -63,7 +67,7 @@ It has the following options,
 
   Highlight group to add to the heading.
 
-## 🎨 Style: decorated
+### 🎨 Style: decorated
 
 ```lua
 heading_1 = {
@@ -89,7 +93,7 @@ It has the following options,
 
   Highlight group for the borders. When the value is a table it's structure is the same as `parts`.
 
-## 🎨 Style: border
+### 🎨 Style: border
 
 ```lua
 heading_3 = {
