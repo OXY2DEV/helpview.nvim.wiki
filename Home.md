@@ -2,6 +2,8 @@
     Decorations for <code>vimdoc/help</code> files in Neovim
 </p>
 
+![helpview_landscape](https://github.com/OXY2DEV/helpview.nvim/blob/images/Main/helpview_landscape.jpg)
+
 <p align="center">
     <sub style="font-size: 0.125rem;">Written completely on mobile!</sub>
 </p>
