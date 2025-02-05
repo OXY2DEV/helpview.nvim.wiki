@@ -157,7 +157,7 @@ Preview modes where hybrid mode is used.
 - Type: `boolean`
 
 
-| Normal hybrid mode | Hybrid mode with `ignore_previews` |
+| Normal hybrid mode | Linewise hybrid mode               |
 |--------------------|------------------------------------|
 | ![hybrid_mode](https://github.com/OXY2DEV/helpview.nvim/blob/images/v2/wiki/hybrid_mode-normal.png) | ![linewise_hybrid_mode](https://github.com/OXY2DEV/helpview.nvim/blob/images/v2/wiki/hybrid_mode-linewise_hybrid_mode.png) |
 
