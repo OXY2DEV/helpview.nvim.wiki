@@ -1,6 +1,6 @@
 <h1 align="center">☄️ helpview.nvim</h1>
 
-<!-- Image -->
+<img src="https://github.com/OXY2DEV/helpview.nvim/blob/images/v2/repo/helpview-3.png">
 
 A hackable & *fancy* vimdoc viewer for Neovim.
 
@@ -637,6 +637,7 @@ It comes with the following sub-commands,
 | ———————————— | ——————————————————— | ———————————————————————————————————————— |
 | `traceExport`| none                | Exports trace logs to `trace.txt`.       |
 | `traceShow`  | none                | Shows trace logs in a window.            |
+
 
 >[!TIP]
 > **buffer** defaults to the current buffer. So, you can run commands on the current buffer without providing the buffer.

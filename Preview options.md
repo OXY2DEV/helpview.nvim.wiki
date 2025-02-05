@@ -145,6 +145,8 @@ Modes where previews will be shown.
 
 - Type: `string[]`
 
+![Hybrid mode](https://github.com/OXY2DEV/helpview.nvim/blob/images/v2/wiki/hybrid_mode-normal.png)
+
 Preview modes where hybrid mode is used.
 
 >[!IMPORTANT]
@@ -154,11 +156,23 @@ Preview modes where hybrid mode is used.
 
 - Type: `boolean`
 
+
+| Normal hybrid mode | Hybrid mode with `ignore_previews` |
+|--------------------|------------------------------------|
+| ![hybrid_mode](https://github.com/OXY2DEV/helpview.nvim/blob/images/v2/wiki/hybrid_mode-normal.png) | ![linewise_hybrid_mode](https://github.com/OXY2DEV/helpview.nvim/blob/images/v2/wiki/hybrid_mode-linewise_hybrid_mode.png) |
+
+
 When `true`, hybrid mode clears the lines around the cursor instead of the range of the node under the cursor.
 
 ## ignore_previews
 
 - Type: `preview.ignore`
+
+
+| Normal hybrid mode | Hybrid mode with `ignore_previews` |
+|--------------------|------------------------------------|
+| ![hybrid_mode](https://github.com/OXY2DEV/helpview.nvim/blob/images/v2/wiki/hybrid_mode-no_ignore_previews.png) | ![linewise_hybrid_mode](https://github.com/OXY2DEV/helpview.nvim/blob/images/v2/wiki/hybrid_mode-ignore_previews.png) |
+
 
 ```lua
 --- Controls which items are affected by `hybrid_mode`.
