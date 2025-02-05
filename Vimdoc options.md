@@ -121,15 +121,15 @@ arguments = {
 ---@field text string[],
 ---@field range node.range
 M.arg = {
-	class = "vimdoc_argument",
-	label = "argument",
-	range = {
-		col_end = 10,
-		col_start = 0,
-		row_end = 7,
-		row_start = 7
-	},
-	text = { "{argument}" }
+    class = "vimdoc_argument",
+    label = "argument",
+    range = {
+        col_end = 10,
+        col_start = 0,
+        row_end = 7,
+        row_start = 7
+    },
+    text = { "{argument}" }
 };
 ```
 
@@ -193,17 +193,17 @@ code_blocks = {
 ---@field text string[],
 ---@field range node.range
 M.code_block = {
-	bottom_border = { false, false },
-	class = "vimdoc_code_block",
-	language = "diff",
-	range = {
-		col_end = 0,
-		col_start = 0,
-		row_end = 5,
-		row_start = 3
-	},
-	text = { ">diff", "    + h" },
-	top_border = { false, false }
+    bottom_border = { false, false },
+    class = "vimdoc_code_block",
+    language = "diff",
+    range = {
+        col_end = 0,
+        col_start = 0,
+        row_end = 5,
+        row_start = 3
+    },
+    text = { ">diff", "    + h" },
+    top_border = { false, false }
 };
 ```
 
@@ -338,28 +338,28 @@ heading_1 = {
 ---@field desc_start? integer
 ---@field desc_end? integer
 M.heading = {
-	class = "vimdoc_heading",
-	delimiter = "------------------------------------------------------------------------------",
-	description = "Hello Neovim!",
-	level = 2,
-	range = {
-		col_end = 0,
-		col_start = 0,
-		desc_end = 13,
-		desc_start = 0,
-		row_end = 9,
-		row_start = 7
-	},
-	tags = {
-		{
-			col_start = 70,
-			tag = "*tag-1*"
-		}, {
-			col_start = 78,
-			tag = "*tag-2*"
-		}
-	},
-	text = { "------------------------------------------------------------------------------", "Hello Neovim!                                                  *tag-1* *tag-2*" }
+    class = "vimdoc_heading",
+    delimiter = "------------------------------------------------------------------------------",
+    description = "Hello Neovim!",
+    level = 2,
+    range = {
+        col_end = 0,
+        col_start = 0,
+        desc_end = 13,
+        desc_start = 0,
+        row_end = 9,
+        row_start = 7
+    },
+    tags = {
+        {
+            col_start = 70,
+            tag = "*tag-1*"
+        }, {
+            col_start = 78,
+            tag = "*tag-2*"
+        }
+    },
+    text = { "------------------------------------------------------------------------------", "Hello Neovim!                                                  *tag-1* *tag-2*" }
 };
 ```
 
@@ -414,15 +414,15 @@ highlight_groups = {
 ---@field text string[],
 ---@field range node.range
 M.hl = {
-	class = "vimdoc_hl",
-	group_name = "Special",
-	range = {
-		col_end = 7,
-		col_start = 0,
-		row_end = 9,
-		row_start = 9
-	},
-	text = { "Special" }
+    class = "vimdoc_hl",
+    group_name = "Special",
+    range = {
+        col_end = 7,
+        col_start = 0,
+        row_end = 9,
+        row_start = 9
+    },
+    text = { "Special" }
 };
 ```
 
@@ -560,14 +560,14 @@ horizontal_rules = {
 ---@field text string[]
 ---@field range node.range
 M.hr = {
-	class = "vimdoc_hr",
-	range = {
-		col_end = 78,
-		col_start = 0,
-		row_end = 8,
-		row_start = 7
-	},
-	text = { "------------------------------------------------------------------------------" }
+    class = "vimdoc_hr",
+    range = {
+        col_end = 78,
+        col_start = 0,
+        row_end = 8,
+        row_start = 7
+    },
+    text = { "------------------------------------------------------------------------------" }
 };
 ```
 
@@ -628,14 +628,14 @@ inline_codes = {
 ---@field text string[],
 ---@field range node.range
 M.inline_code = {
-	class = "vimdoc_inline_code",
-	range = {
-		col_end = 4,
-		col_start = 0,
-		row_end = 9,
-		row_start = 9
-	},
-	text = { "`hi`" }
+    class = "vimdoc_inline_code",
+    range = {
+        col_end = 4,
+        col_start = 0,
+        row_end = 9,
+        row_start = 9
+    },
+    text = { "`hi`" }
 };
 ```
 
@@ -684,15 +684,15 @@ keycodes = {
 ---@field text string[],
 ---@field range node.range
 M.keycode = {
-	class = "vimdoc_keycode",
-	label = "C-S",
-	range = {
-		col_end = 5,
-		col_start = 0,
-		row_end = 9,
-		row_start = 9
-	},
-	text = { "<C-S>" }
+    class = "vimdoc_keycode",
+    label = "C-S",
+    range = {
+        col_end = 5,
+        col_start = 0,
+        row_end = 9,
+        row_start = 9
+    },
+    text = { "<C-S>" }
 };
 ```
 
@@ -752,35 +752,35 @@ modelines = {
 ---@field text string[],
 ---@field range node.range
 M.modeline = {
-	class = "vimdoc_modeline",
-	options = {
-		{
-			option = "textwidth",
-			value = 78
-		}, {
-			option = "iskeyword",
-			value = '!-~,^*,^\\|,^\\"'
-		}, {
-			option = "tabstop",
-			value = 8
-		}, {
-			option = "expandtab",
-			value = false
-		}, {
-			option = "filetype",
-			value = "help"
-		}, {
-			option = "rightleft",
-			value = false
-		}
-	},
-	range = {
-		col_end = 0,
-		col_start = 1,
-		row_end = 11,
-		row_start = 10
-	},
-	text = { 'vim:tw=78:isk=!-~,^*,^\\|,^\\":ts=8:noet:ft=help:norl:' }
+    class = "vimdoc_modeline",
+    options = {
+        {
+            option = "textwidth",
+            value = 78
+        }, {
+            option = "iskeyword",
+            value = '!-~,^*,^\\|,^\\"'
+        }, {
+            option = "tabstop",
+            value = 8
+        }, {
+            option = "expandtab",
+            value = false
+        }, {
+            option = "filetype",
+            value = "help"
+        }, {
+            option = "rightleft",
+            value = false
+        }
+    },
+    range = {
+        col_end = 0,
+        col_start = 1,
+        row_end = 11,
+        row_start = 10
+    },
+    text = { 'vim:tw=78:isk=!-~,^*,^\\|,^\\":ts=8:noet:ft=help:norl:' }
 };
 ```
 
@@ -835,15 +835,15 @@ notes = {
 ---@field text string[],
 ---@field range node.range
 M.note = {
-	class = "vimdoc_note",
-	label = "Note",
-	range = {
-		col_end = 5,
-		col_start = 0,
-		row_end = 9,
-		row_start = 9
-	},
-	text = { "Note:" }
+    class = "vimdoc_note",
+    label = "Note",
+    range = {
+        col_end = 5,
+        col_start = 0,
+        row_end = 9,
+        row_start = 9
+    },
+    text = { "Note:" }
 };
 ```
 
@@ -890,15 +890,15 @@ optionlinks = {
 ---@field text string[],
 ---@field range node.range
 M.optionlink = {
-	class = "vimdoc_optionlink",
-	label = "expandtab",
-	range = {
-		col_end = 11,
-		col_start = 0,
-		row_end = 9,
-		row_start = 9
-	},
-	text = { "'expandtab'" }
+    class = "vimdoc_optionlink",
+    label = "expandtab",
+    range = {
+        col_end = 11,
+        col_start = 0,
+        row_end = 9,
+        row_start = 9
+    },
+    text = { "'expandtab'" }
 };
 ```
 
@@ -950,15 +950,15 @@ tags = {
 ---@field text string[],
 ---@field range node.range
 M.tag = {
-	class = "vimdoc_tag",
-	range = {
-		col_end = 5,
-		col_start = 0,
-		row_end = 9,
-		row_start = 9
-	},
-	tag = "tag",
-	text = { "*tag*" }
+    class = "vimdoc_tag",
+    range = {
+        col_end = 5,
+        col_start = 0,
+        row_end = 9,
+        row_start = 9
+    },
+    tag = "tag",
+    text = { "*tag*" }
 };
 ```
 
@@ -1006,15 +1006,15 @@ taglinks = {
 ---@field text string[],
 ---@field range node.range
 M.taglink = {
-	class = "vimdoc_taglink",
-	label = "taglink",
-	range = {
-		col_end = 9,
-		col_start = 0,
-		row_end = 9,
-		row_start = 9
-	},
-	text = { "|taglink|" }
+    class = "vimdoc_taglink",
+    label = "taglink",
+    range = {
+        col_end = 9,
+        col_start = 0,
+        row_end = 9,
+        row_start = 9
+    },
+    text = { "|taglink|" }
 };
 ```
 
@@ -1342,15 +1342,15 @@ urls = {
 ---@field text string[],
 ---@field range node.range
 M.url = {
-	class = "vimdoc_url",
-	label = "https://neovim.io/doc/user/api.html#api-definitions",
-	range = {
-		col_end = 51,
-		col_start = 0,
-		row_end = 1,
-		row_start = 1
-	},
-	text = { "https://neovim.io/doc/user/api.html#api-definitions" }
+    class = "vimdoc_url",
+    label = "https://neovim.io/doc/user/api.html#api-definitions",
+    range = {
+        col_end = 51,
+        col_start = 0,
+        row_end = 1,
+        row_start = 1
+    },
+    text = { "https://neovim.io/doc/user/api.html#api-definitions" }
 };
 ```
 
